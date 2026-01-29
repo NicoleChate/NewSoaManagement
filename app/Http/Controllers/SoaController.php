@@ -38,7 +38,7 @@ class SoaController extends Controller
 
     private function getAccountsForSOA()
     {
-        return Account::whereDay('start_date', 20)->get();
+        return Account::whereDay('start_date', 23)->get();
         // return Account::whereDay('start_date', \Carbon\Carbon::now()->addDays(10)->day)->get();
     }
 }
